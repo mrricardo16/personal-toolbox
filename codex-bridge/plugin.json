@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-bridge",
+  "version": "1.1.2",
+  "description": "通过已连接的 Desktop Commander Remote 调度 Windows 上的 Codex 内置 CLI，管理会话、执行和审查结果。",
+  "author": {
+    "name": "mrricardo16"
+  },
+  "keywords": [
+    "Codex",
+    "Desktop Commander",
+    "CB",
+    "Agent",
+    "PowerShell"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "CB-状态：检查连接和 Codex CLI",
+          "CB-列表：查询最近会话",
+          "CB-协作：在指定工作区开展开发与审查"
+        ],
+        "developerName": "mrricardo16",
+        "displayName": "Codex Bridge",
+        "longDescription": "通过既有 Desktop Commander 连接发现、创建、恢复、打开 Codex 会话，提交任务并解析 JSONL；默认限定工作区。",
+        "shortDescription": "ChatGPT 与本地 Codex 协作"
+      }
+    }
+  }
+}

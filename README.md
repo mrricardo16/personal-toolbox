@@ -13,6 +13,7 @@
 | [TRPG AI 主持助手](trpg-dm-assistant/README.md) | 单人跑团、剧情和状态管理 | 浏览器打开构建后的 HTML |
 | [AI 文档助手](ai-document-writer/README.md) | 公文写作、DOCX 参考、年度总结与 Word 导出 | Windows 便携包 / Linux Web 服务；保留旧版单 HTML |
 | [工业场景相机可照范围计算器](camera-fov-calculator/index.html) | 相机视野与可覆盖货位估算 | 浏览器打开 HTML |
+| [Codex Bridge](codex-bridge/README.md) | ChatGPT 与 Windows 本地 Codex 会话调度 | 私有插件 / Python 启动器 |
 
 > 各工具的依赖、功能、运行方式及测试情况以对应目录的 README 为准；仓库整体不保证所有工具都能直接双击 HTML 运行。
 
@@ -95,6 +96,12 @@
 用于计算工业场景下相机的可照范围，以及考虑货位尺寸、间隔和每边误差余量后可照货位数量，并绘制货位布局示意图。
 
 使用说明见 [camera-fov-calculator/README.md](camera-fov-calculator/README.md)。
+
+### Codex Bridge（v1.1.2）
+
+路径：[codex-bridge/](codex-bridge/) · [使用说明](codex-bridge/README.md)
+
+通过 Desktop Commander 和官方 Codex CLI 管理会话、任务投递、日志监视和结果审查。支持分场景权限路由；本地启动器为 1.1.1。公开源码不含私有插件实例、凭据或运行日志。
 
 ## 后续收录方向
 
